@@ -60,6 +60,7 @@
 | 备用 | https://kuaishoudjj.cc |
 | 备用 | https://kuaishoudjj.com |
 | 备用 | https://kuaishoudjj.net |
+| 备用 | https://kuaishoudjl.cc |
 | 备用 | https://kuaishoudjl.com |
 | 备用 | https://kuaishouduanj.cc |
 | 备用 | https://kuaishouduanj.com |
