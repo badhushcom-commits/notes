@@ -31,6 +31,7 @@
 | 备用 | https://xiaoludje.net |
 | 备用 | https://xiaoludjf.cc |
 | 备用 | https://xiaoludjf.com |
+| 备用 | https://xiaoludjf.net |
 | 备用 | https://xiaoluduanj.cc |
 | 备用 | https://xiaoluduanj.com |
 | 备用 | https://xiaoluduanj.net |
