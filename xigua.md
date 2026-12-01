@@ -64,6 +64,7 @@
 | 备用 | https://xiguaduanjun.cc |
 | 备用 | https://xiguaduanjun.com |
 | 备用 | https://xiguaduanjun.net |
+| 备用 | https://xiguaduanjuo.cc |
 | 备用 | https://xiguaduanjuo.com |
 | 备用 | https://xiguaduanjusp.com |
 
