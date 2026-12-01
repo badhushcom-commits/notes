@@ -49,6 +49,7 @@
 | 备用 | https://xiongmaoduanjui.net |
 | 备用 | https://xiongmaoduanjuj.cc |
 | 备用 | https://xiongmaoduanjuj.com |
+| 备用 | https://xiongmaoduanjuj.net |
 
 > 站内地址页（能打开时以它为准，更新更实时）：https://xiongmaodj.net/dizhi/
 
