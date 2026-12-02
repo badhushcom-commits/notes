@@ -56,6 +56,7 @@
 | 备用 | https://huangguodjn.com |
 | 备用 | https://huangguodjn.net |
 | 备用 | https://huangguodjo.cc |
+| 备用 | https://huangguodjo.net |
 | 备用 | https://huangguodjp.net |
 | 备用 | https://huangguoduanj.cc |
 | 备用 | https://huangguoduanj.net |
