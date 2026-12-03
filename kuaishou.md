@@ -66,6 +66,7 @@
 | 备用 | https://kuaishoudjl.cc |
 | 备用 | https://kuaishoudjl.com |
 | 备用 | https://kuaishoudjl.net |
+| 备用 | https://kuaishoudjm.cc |
 | 备用 | https://kuaishoudjm.com |
 | 备用 | https://kuaishouduanj.cc |
 | 备用 | https://kuaishouduanj.com |
