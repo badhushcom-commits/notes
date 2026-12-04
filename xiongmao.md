@@ -55,6 +55,7 @@
 | 备用 | https://xiongmaoduanjuk.net |
 | 备用 | https://xiongmaoduanjul.cc |
 | 备用 | https://xiongmaoduanjul.com |
+| 备用 | https://xiongmaoduanjul.net |
 
 > 站内地址页（能打开时以它为准，更新更实时）：https://xiongmaodj.net/dizhi/
 
