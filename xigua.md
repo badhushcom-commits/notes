@@ -70,6 +70,7 @@
 | 备用 | https://xiguaduanjup.cc |
 | 备用 | https://xiguaduanjup.com |
 | 备用 | https://xiguaduanjup.net |
+| 备用 | https://xiguaduanjuq.cc |
 | 备用 | https://xiguaduanjuq.com |
 | 备用 | https://xiguaduanjusp.com |
 
