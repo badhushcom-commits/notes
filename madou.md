@@ -65,6 +65,7 @@
 | 备用 | https://madoudjm.cc |
 | 备用 | https://madoudjm.com |
 | 备用 | https://madoudjm.net |
+| 备用 | https://madoudjn.com |
 | 备用 | https://madouduanj.cc |
 | 备用 | https://madouduanj.com |
 | 备用 | https://madouduanj.net |
