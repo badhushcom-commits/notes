@@ -41,6 +41,7 @@
 | 备用 | https://xiaoludjo.cc |
 | 备用 | https://xiaoludjo.com |
 | 备用 | https://xiaoludjo.net |
+| 备用 | https://xiaoludjp.com |
 | 备用 | https://xiaoluduanj.cc |
 | 备用 | https://xiaoluduanj.com |
 | 备用 | https://xiaoluduanj.net |
