@@ -2,7 +2,7 @@
 
 黄桃短剧汇聚全网热门短剧全集,免费高清在线畅追:霸总闪婚、娱乐圈、校园青春、重生逆袭与大女主多元题材,每日上新,竖屏沉浸,手机电脑打开即看,无需下载安装。
 
-> 最后更新：2026-12-04
+> 最后更新：2026-12-05
 
 ## 🌐 最新地址
 
@@ -69,6 +69,7 @@
 | 备用 | https://huangtaodjl.net |
 | 备用 | https://huangtaodjm.cc |
 | 备用 | https://huangtaodjm.com |
+| 备用 | https://huangtaodjm.net |
 | 备用 | https://huangtaoduanj.cc |
 | 备用 | https://huangtaoduanj.com |
 | 备用 | https://huangtaoduanj.net |
