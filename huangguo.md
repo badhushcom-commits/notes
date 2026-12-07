@@ -65,6 +65,7 @@
 | 备用 | https://huangguodjr.net |
 | 备用 | https://huangguodjs.cc |
 | 备用 | https://huangguodjs.net |
+| 备用 | https://huangguodjt.cc |
 | 备用 | https://huangguoduanj.cc |
 | 备用 | https://huangguoduanj.net |
 | 备用 | https://huangguoduanjua.cc |
