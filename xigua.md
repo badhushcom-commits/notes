@@ -2,7 +2,7 @@
 
 西瓜短剧精选上万部短剧全集免费在线观看,涵盖西瓜首发原创、魔改剧场、真人出演、都市甜宠、复仇逆袭、古装虐恋等题材,每日更新,高清竖屏沉浸追剧,手机电脑打开即看,无需下载。
 
-> 最后更新：2026-12-05
+> 最后更新：2026-12-07
 
 ## 🌐 最新地址
 
@@ -73,6 +73,7 @@
 | 备用 | https://xiguaduanjuq.cc |
 | 备用 | https://xiguaduanjuq.com |
 | 备用 | https://xiguaduanjuq.net |
+| 备用 | https://xiguaduanjur.cc |
 | 备用 | https://xiguaduanjur.com |
 | 备用 | https://xiguaduanjusp.com |
 
