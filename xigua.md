@@ -76,6 +76,7 @@
 | 备用 | https://xiguaduanjur.cc |
 | 备用 | https://xiguaduanjur.com |
 | 备用 | https://xiguaduanjur.net |
+| 备用 | https://xiguaduanjus.cc |
 | 备用 | https://xiguaduanjus.com |
 | 备用 | https://xiguaduanjusp.com |
 
