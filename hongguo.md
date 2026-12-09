@@ -2,7 +2,7 @@
 
 红果视频精选上万部短剧全集免费在线观看,涵盖红果首发原创、爆红剧场、真人剧场、都市甜宠、复仇逆袭、古装虐恋等题材,每日更新,高清竖屏沉浸追剧,手机电脑打开即看,无需下载。
 
-> 最后更新：2026-10-19
+> 最后更新：2026-12-09
 
 ## 🌐 最新地址
 
@@ -13,6 +13,7 @@
 | 主站 | https://hongguodj.tv |
 | 备用 | https://aihongguo.net |
 | 备用 | https://hongguoai.cc |
+| 备用 | https://hongguodja.com |
 | 备用 | https://hongguodrama.cc |
 | 备用 | https://hongguomgdj.com |
 | 备用 | https://hongguomgdj.net |
