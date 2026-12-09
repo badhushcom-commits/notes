@@ -45,6 +45,7 @@
 | 备用 | https://huangdoudja.cc |
 | 备用 | https://huangdoudja.com |
 | 备用 | https://huangdoudja.net |
+| 备用 | https://huangdoudjab.cc |
 | 备用 | https://huangdoudjab.com |
 | 备用 | https://huangdoudjb.cc |
 | 备用 | https://huangdoudjb.com |
