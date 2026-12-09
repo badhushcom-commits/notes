@@ -2,7 +2,7 @@
 
 黄豆短剧提供 4200+ 部短剧全集免费在线观看:ai每日大赛、魔改短剧AI、真人短剧、AI漫剧、二次元同人四大类齐备,虐恋、复仇、重生、古装、恐怖怪谈题材应有尽有。每日更新追更,高清免费看,无需下载,手机电脑打开即看。
 
-> 最后更新：2026-12-07
+> 最后更新：2026-12-09
 
 ## 🌐 最新地址
 
@@ -45,6 +45,7 @@
 | 备用 | https://huangdoudja.cc |
 | 备用 | https://huangdoudja.com |
 | 备用 | https://huangdoudja.net |
+| 备用 | https://huangdoudjab.com |
 | 备用 | https://huangdoudjb.cc |
 | 备用 | https://huangdoudjb.com |
 | 备用 | https://huangdoudjb.net |
@@ -153,8 +154,8 @@
 
 如果上面的地址全部打不开，通过下面任一渠道获取：
 
-- Telegram：https://t.me/hh2jdj
-- X（Twitter）：https://x.com/raulpaca1217
+- Telegram：https://t.me/hddj2026
+- X（Twitter）：https://x.com/huangdoudj
 - 邮箱：feilengko7@gmail.com
 - 本页面（收藏它，它不在主站的服务器上，主站打不开时它通常还在）
 
