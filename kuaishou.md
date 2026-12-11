@@ -77,6 +77,7 @@
 | 备用 | https://kuaishoudjp.cc |
 | 备用 | https://kuaishoudjp.com |
 | 备用 | https://kuaishoudjp.net |
+| 备用 | https://kuaishoudjq.com |
 | 备用 | https://kuaishouduanj.cc |
 | 备用 | https://kuaishouduanj.com |
 | 备用 | https://kuaishouduanj.net |
